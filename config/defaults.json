@@ -1,0 +1,23 @@
+{
+  "fps": 1,
+  "scene_threshold": 0.35,
+  "motion_threshold": 0.5,
+  "camera_intrinsics": {
+    "focal_est_px": 800,
+    "principal_point": "center"
+  },
+  "shot_buckets": {
+    "extreme_close_up": 0.55,
+    "close_up": 0.35,
+    "medium_close_up": 0.20,
+    "medium": 0.10,
+    "medium_long": 0.05,
+    "long": 0.02
+  },
+  "storyboard": {
+    "tile_w": 320,
+    "tile_h": 180,
+    "cols": 4,
+    "max_tiles": 24
+  }
+}
